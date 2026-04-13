@@ -32,10 +32,13 @@ const Header = () => {
           <div className="flex items-center">
             <button 
               onClick={() => scrollToSection('hero')}
-              className="text-2xl font-bold text-white hover:text-red-500 transition-colors duration-300"
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              className="hover:opacity-80 transition-opacity duration-300"
             >
-              Pho Cuong
+              <img 
+                src="https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/p07t4ymg_image.png"
+                alt="Pho Cuong Vietnamese Noodle Soup"
+                className="h-14 w-auto"
+              />
             </button>
           </div>
 
