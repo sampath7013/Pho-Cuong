@@ -17,7 +17,7 @@ const HeroSection = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1730900807088-8b5b4fcbd482?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxzdGVhbWluZyUyMHBobyUyMGJvd2x8ZW58MHx8fHwxNzc2MDQwNjc4fDA&ixlib=rb-4.1.0&q=85')`
+            backgroundImage: `url('https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/diae6rfb_image.png')`
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/90" />
