@@ -41,25 +41,29 @@ export const menuCategories = [
         id: "P2",
         name: "Phở Tái (Rare Beef Pho)",
         description: "Eye of round steak and rice noodles in rich beef broth",
-        price: 11.50
+        price: 11.50,
+        image: "https://images.unsplash.com/photo-1766050586763-723571af4dde"
       },
       {
         id: "P3",
         name: "Phở Tái Nạm (Beef Pho Combo)",
         description: "Eye of round steak and brisket",
-        price: 11.50
+        price: 11.50,
+        image: "https://images.unsplash.com/photo-1701480253822-1842236c9a97"
       },
       {
         id: "P4",
         name: "Phở Bò Viên (Meatball Pho)",
         description: "Vietnamese beef meatballs in savory broth",
-        price: 11.50
+        price: 11.50,
+        image: "https://images.pexels.com/photos/29305882/pexels-photo-29305882.jpeg"
       },
       {
         id: "P5",
         name: "Phở Đặc Biệt (House Special Pho)",
         description: "Combination of all beef cuts with meatballs",
-        price: 12.50
+        price: 12.50,
+        image: "https://images.unsplash.com/photo-1631709497146-a239ef373cf1"
       }
     ]
   },
