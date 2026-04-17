@@ -36,7 +36,7 @@ export const menuCategories = [
         vietnameseName: "Cha Gio",
         description: "Crispy fried egg rolls (2)",
         price: 5.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/crg6bscm_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/yuogmpgh_image.png"
       },
       {
         id: "A2",
@@ -52,7 +52,7 @@ export const menuCategories = [
         vietnameseName: "Hoanh Thanh Cua",
         description: "Crab wontons (4)",
         price: 4.75,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/flm4s6v4_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/12vceaap_image.png"
       },
       {
         id: "A6",
@@ -68,7 +68,7 @@ export const menuCategories = [
         vietnameseName: "Banh Mi Thit Nguoi",
         description: "Classic Vietnamese sandwich",
         price: 5.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/267b74jw_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/5rps5sg1_image.png"
       }
     ]
   },
@@ -347,7 +347,7 @@ export const menuCategories = [
         description: "Combination Fried Rice",
         price: 10.85,
         featured: true,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/flm4s6v4_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/9b7cobtq_image.png"
       }
     ]
   },
@@ -363,7 +363,7 @@ export const menuCategories = [
         description: "French bread w/ beef stew",
         price: 11.65,
         featured: true,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/267b74jw_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
       },
       {
         id: "BK36",
@@ -371,7 +371,7 @@ export const menuCategories = [
         vietnameseName: "Hu Tieu Bo Kho",
         description: "Clear noodle w/ beef stew",
         price: 13.25,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/mno488q5_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
       },
       {
         id: "BK37",
@@ -379,7 +379,7 @@ export const menuCategories = [
         vietnameseName: "Mi Bo Kho",
         description: "Thin egg noodle w/ beef stew",
         price: 13.25,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/mno488q5_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
       },
       {
         id: "BK38",
@@ -387,7 +387,7 @@ export const menuCategories = [
         vietnameseName: "Hu Tieu Mi Bo Kho",
         description: "Clear & thin egg noodle w/ beef stew",
         price: 13.25,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/mno488q5_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
       }
     ]
   },
