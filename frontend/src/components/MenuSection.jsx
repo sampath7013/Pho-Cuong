@@ -82,14 +82,40 @@ const MenuSection = () => {
                           </Badge>
                         )}
                       </div>
+                      {item.vietnameseName && (
+                        <p className="text-sm text-cream/50 italic mb-1">{item.vietnameseName}</p>
+                      )}
                       <p className="text-cream/70 leading-relaxed">{item.description}</p>
                     </div>
 
                     {/* Price */}
                     <div className="flex items-center sm:items-start">
-                      <span className="text-2xl font-bold text-red-500">
-                        ${item.price.toFixed(2)}
-                      </span>
+                      {item.prices ? (
+                        <div className="flex flex-col gap-1">
+                          {item.prices.small && (
+                            <div className="flex justify-between gap-3">
+                              <span className="text-sm text-cream/60">S</span>
+                              <span className="text-lg font-bold text-red-500">${item.prices.small.toFixed(2)}</span>
+                            </div>
+                          )}
+                          {item.prices.medium && (
+                            <div className="flex justify-between gap-3">
+                              <span className="text-sm text-cream/60">M</span>
+                              <span className="text-lg font-bold text-red-500">${item.prices.medium.toFixed(2)}</span>
+                            </div>
+                          )}
+                          {item.prices.large && (
+                            <div className="flex justify-between gap-3">
+                              <span className="text-sm text-cream/60">L</span>
+                              <span className="text-lg font-bold text-red-500">${item.prices.large.toFixed(2)}</span>
+                            </div>
+                          )}
+                        </div>
+                      ) : (
+                        <span className="text-2xl font-bold text-red-500">
+                          ${item.price.toFixed(2)}
+                        </span>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -100,8 +126,8 @@ const MenuSection = () => {
 
         {/* Call to Action */}
         <div className="text-center mt-16">
-          <p className="text-cream/60 mb-6 text-sm uppercase tracking-wider">
-            * Prices subject to change without notice
+          <p className="text-yellow-400 font-bold mb-6 text-lg uppercase tracking-wider bg-black/30 inline-block px-8 py-3 rounded-lg border-2 border-yellow-400/50">
+            ⚠️ PRICE CAN CHANGE WITHOUT NOTICE
           </p>
           <a
             href="tel:+13162608218"

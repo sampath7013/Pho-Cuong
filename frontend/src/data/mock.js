@@ -1,24 +1,24 @@
-// Mock data for Pho Cuong Restaurant
+// Comprehensive menu data for Pho Cuong Restaurant
 
 export const restaurantInfo = {
   name: "Pho Cuong",
   tagline: "Vietnamese Noodle Soup",
-  phone: "+1 316-260-8218",
+  phone: "(316) 260-8218",
   address: {
-    street: "6605 E 37th St N Ste 100",
+    street: "6605 E. 37th North, STE 100",
     city: "Wichita",
-    state: "KS",
-    zip: "67220",
-    full: "6605 E 37th St N Ste 100, Wichita, KS 67220"
+    state: "Kansas",
+    zip: "67226",
+    full: "6605 E. 37th North, STE 100, Wichita, Kansas 67226"
   },
   hours: {
     monday: "Closed",
-    tuesday: "9:00 AM - 8:00 PM",
-    wednesday: "9:00 AM - 8:00 PM",
-    thursday: "9:00 AM - 8:00 PM",
-    friday: "9:00 AM - 8:00 PM",
-    saturday: "9:00 AM - 8:00 PM",
-    sunday: "9:00 AM - 3:00 PM"
+    tuesday: "9:30 AM - 8:00 PM",
+    wednesday: "9:30 AM - 8:00 PM",
+    thursday: "9:30 AM - 8:00 PM",
+    friday: "9:30 AM - 8:00 PM",
+    saturday: "9:30 AM - 8:00 PM",
+    sunday: "9:30 AM - 3:00 PM"
   },
   rating: 4.3,
   totalReviews: 445
@@ -27,164 +27,546 @@ export const restaurantInfo = {
 export const menuCategories = [
   {
     id: 1,
-    name: "Phở - Vietnamese Noodle Soup",
-    description: "Traditional Vietnamese soup with rice noodles, aromatic broth, and fresh herbs",
+    name: "Khai Vị - Appetizers",
+    description: "Perfect starters to begin your Vietnamese culinary journey",
     items: [
       {
-        id: "P1",
-        name: "Phở Gà (Chicken Pho)",
-        description: "Delicate, clear broth with tender chicken and fresh rice noodles",
-        price: 11.50,
-        image: "https://images.unsplash.com/photo-1730900979914-7e34981744b0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxzdGVhbWluZyUyMHBobyUyMGJvd2x8ZW58MHx8fHwxNzc2MDQwNjc4fDA&ixlib=rb-4.1.0&q=85"
+        id: "A1",
+        name: "Chả Giò (2)",
+        vietnameseName: "Cha Gio",
+        description: "Crispy fried egg rolls (2)",
+        price: 5.95,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/7qeo7785_image.png"
       },
       {
-        id: "P2",
-        name: "Phở Tái (Rare Beef Pho)",
-        description: "Eye of round steak and rice noodles in rich beef broth",
-        price: 11.50,
-        image: "https://images.unsplash.com/photo-1766050586763-723571af4dde"
+        id: "A2",
+        name: "Gỏi Cuốn (2)",
+        vietnameseName: "Goi Cuon",
+        description: "Fresh spring rolls (2)",
+        price: 5.95,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/823yyl6e_image.png"
       },
       {
-        id: "P3",
-        name: "Phở Tái Nạm (Beef Pho Combo)",
-        description: "Eye of round steak and brisket",
-        price: 11.50,
-        image: "https://images.unsplash.com/photo-1701480253822-1842236c9a97"
+        id: "A3",
+        name: "Hoành Thánh Cua (4)",
+        vietnameseName: "Hoanh Thanh Cua",
+        description: "Crab wontons (4)",
+        price: 4.75,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/flm4s6v4_image.png"
       },
       {
-        id: "P4",
-        name: "Phở Bò Viên (Meatball Pho)",
-        description: "Vietnamese beef meatballs in savory broth",
-        price: 11.50,
-        image: "https://images.pexels.com/photos/29305882/pexels-photo-29305882.jpeg"
+        id: "A6",
+        name: "Bánh Mì Thịt Nướng",
+        vietnameseName: "Banh Mi Thit Nuong",
+        description: "Charbroiled pork sandwich",
+        price: 3.95
       },
       {
-        id: "P5",
-        name: "Phở Đặc Biệt (House Special Pho)",
-        description: "Combination of all beef cuts with meatballs",
-        price: 12.50,
-        image: "https://images.unsplash.com/photo-1631709497146-a239ef373cf1"
+        id: "A7",
+        name: "Bánh Mì Thịt Nguội",
+        vietnameseName: "Banh Mi Thit Nguoi",
+        description: "Classic Vietnamese sandwich",
+        price: 5.95,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/267b74jw_image.png"
       }
     ]
   },
   {
     id: 2,
-    name: "Bò Kho - Beef Stew Soup",
-    description: "Rich, aromatic, slow-cooked Vietnamese beef stew",
+    name: "Phở Bò - Beef Noodle Soup",
+    description: "Traditional Vietnamese soup with rice noodles, aromatic beef broth, and fresh herbs",
     items: [
       {
-        id: "BK1",
-        name: "Bò Kho with Rice Noodles",
-        description: "Traditional beef stew with tender chunks of beef and aromatic spices",
-        price: 12.50,
-        featured: true
+        id: "P1",
+        name: "Phở Cường Đặc Biệt",
+        vietnameseName: "Pho Cuong Dac Biet",
+        description: "Combination beef noodle soup with rare steak, well done flank, brisket, soft tendon and tripe",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 },
+        featured: true,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/7qeo7785_image.png"
       },
       {
-        id: "BK2",
-        name: "Bò Kho with French Bread",
-        description: "Hearty beef stew served with crispy French baguette",
-        price: 12.50,
-        featured: true
+        id: "P2",
+        name: "Phở Tái",
+        vietnameseName: "Pho Tai",
+        description: "Noodle soup with rare steak",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P3",
+        name: "Phở Tái Gân",
+        vietnameseName: "Pho Tai Gan",
+        description: "Noodle soup with rare steak, well done flank, soft tendon",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P4",
+        name: "Phở Tái Nạm Gầu",
+        vietnameseName: "Pho Tai Nam Gau",
+        description: "Noodle soup with rare steak, well done flank, brisket",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P5",
+        name: "Phở Tái Gầu Gầu",
+        vietnameseName: "Pho Tai Gau Gau",
+        description: "Noodle soup with rare steak, well done brisket",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P6",
+        name: "Phở Tái Bò Viên",
+        vietnameseName: "Pho Tai Bo Vien",
+        description: "Noodle soup with rare steak, beef meatballs",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P7",
+        name: "Phở Tái Vè Bò Viên",
+        vietnameseName: "Pho Tai Va Bo Vien",
+        description: "Noodle soup with rare steak, well done flank, beef meatballs",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P8",
+        name: "Phở Tái Nạm Gầu Bò Viên",
+        vietnameseName: "Pho Tai Nam Gau Bo Vien",
+        description: "Noodle soup with rare steak, well done flank, brisket, beef meatballs",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P9",
+        name: "Phở Tái Gầu Gầu Bò Viên",
+        vietnameseName: "Pho Tai Gau Gau Bo Vien",
+        description: "Noodle soup with rare steak, well done brisket, beef meatballs",
+        prices: { small: 10.95, medium: 12.45, large: 13.95 }
+      },
+      {
+        id: "P10",
+        name: "Phở Gà",
+        vietnameseName: "Pho Ga",
+        description: "Chicken noodle soup served with fresh bean sprout, basil, lime, cilantro, red onion, green onion and jalapeño",
+        prices: { medium: 12.85, large: 13.85 },
+        featured: true,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/7qeo7785_image.png"
       }
     ]
   },
   {
     id: 3,
-    name: "Cơm Chiên - Fried Rice",
-    description: "Wok-tossed rice with fresh ingredients",
+    name: "Bún - Vermicelli",
+    description: "Rice vermicelli noodles with fresh vegetables and herbs",
     items: [
       {
-        id: "FR1",
-        name: "Crab Meat & Shrimp Fried Rice",
-        description: "Premium fried rice with succulent crab and shrimp",
-        price: 13.25,
-        featured: true
+        id: "B19",
+        name: "Bún Thịt Nướng",
+        vietnameseName: "Bun Thit Nuong",
+        description: "Vermicelli w/ charbroiled sliced pork",
+        price: 11.65
       },
       {
-        id: "FR2",
-        name: "Salted Fish Fried Rice",
-        description: "Traditional Vietnamese fried rice with salted fish",
-        price: 12.25
+        id: "B21",
+        name: "Bún Thịt Nướng Chả Giò",
+        vietnameseName: "Bun Thit Nuong Cha Gio",
+        description: "Vermicelli w/ charbroiled sliced pork & egg roll",
+        price: 11.65
       },
       {
-        id: "FR3",
-        name: "Chicken Fried Rice",
-        description: "Classic fried rice with tender chicken",
-        price: 11.50
+        id: "B23",
+        name: "Bún Bò Nướng Sả",
+        vietnameseName: "Bun Bo Nuong Sa",
+        description: "Vermicelli w/ shredded pork & egg rolls",
+        price: 11.65
       },
       {
-        id: "FR4",
-        name: "Pork Fried Rice",
-        description: "Savory fried rice with seasoned pork",
-        price: 11.50
+        id: "B25",
+        name: "Bún Gà Nướng",
+        vietnameseName: "Bun Ga Nuong",
+        description: "Vermicelli w/ charbroiled chicken",
+        price: 11.65
+      },
+      {
+        id: "B26",
+        name: "Bún Gà Nướng Chả Giò",
+        vietnameseName: "Bun Ga Nuong Cha Gio",
+        description: "Vermicelli w/ charbroiled chicken & egg roll",
+        price: 11.65
+      },
+      {
+        id: "B27",
+        name: "Bún Tôm Nướng",
+        vietnameseName: "Bun Tom Nuong",
+        description: "Vermicelli w/ charbroiled shrimp",
+        price: 11.65
+      },
+      {
+        id: "B28",
+        name: "Bún Tôm Nướng Chả Giò",
+        vietnameseName: "Bun Tom Nuong Cha Gio",
+        description: "Vermicelli w/ charbroiled shrimp & egg roll",
+        price: 11.65
+      },
+      {
+        id: "B29",
+        name: "Bún Combo",
+        vietnameseName: "Bun Combo",
+        description: "Vermicelli w/ charbroiled shrimp, sliced pork & egg roll",
+        price: 11.65
+      },
+      {
+        id: "B30",
+        name: "Bún Bò Tái (Đà Nẵng Style)",
+        vietnameseName: "Bun Bo Tai (Da Nang Style)",
+        description: "Vermicelli noodle soup w/ well done brisket, eye round steak, pork leg and pork cake blood",
+        price: 13.25
       }
     ]
   },
   {
     id: 4,
-    name: "Appetizers",
-    description: "Perfect starters to begin your Vietnamese culinary journey",
+    name: "Cơm Đĩa - Steam Rice Plate",
+    description: "Steamed rice served with grilled meats and vegetables",
     items: [
       {
-        id: "A1",
-        name: "Egg Rolls (2 pieces)",
-        description: "Perfectly crispy Vietnamese egg rolls",
-        price: 3.50
+        id: "C11",
+        name: "Cơm Sườn Nướng",
+        vietnameseName: "Com Suon Nuong",
+        description: "Steam rice w/ 2 char broiled pork chops",
+        price: 11.65
       },
       {
-        id: "A2",
-        name: "Crab Rangoon (6 pieces)",
-        description: "Crispy wontons filled with cream cheese and crab",
-        price: 6.50
+        id: "C12",
+        name: "Cơm Bì Sườn Nướng",
+        vietnameseName: "Com Bi Suon Nuong",
+        description: "Steam rice w/ char broiled sliced pork & char broiled pork chop",
+        price: 11.65
       },
       {
-        id: "A3",
-        name: "Spring Rolls (2 pieces)",
-        description: "Fresh spring rolls with shrimp and vegetables",
-        price: 4.50
+        id: "C13",
+        name: "Cơm Bì Sườn Nướng Chả Giò",
+        vietnameseName: "Com Bi Suon Nuong Cha Gio",
+        description: "Steam rice w/ char broiled sliced pork, char broiled pork chop & egg roll",
+        price: 12.65
+      },
+      {
+        id: "C14",
+        name: "Cơm Thịt Nướng",
+        vietnameseName: "Com Thit Nuong",
+        description: "Steam rice w/ char broiled sliced pork",
+        price: 11.65
+      },
+      {
+        id: "C15",
+        name: "Cơm Bì Thịt Nướng",
+        vietnameseName: "Com Bi Thit Nuong",
+        description: "Steam rice w/ char broiled sliced pork & shredded pork",
+        price: 11.65
+      },
+      {
+        id: "C16",
+        name: "Cơm Bì Thịt Nướng Chả Giò",
+        vietnameseName: "Com Bi Thit Nuong Cha Gio",
+        description: "Steam rice w/ char broiled sliced pork & fried egg",
+        price: 12.65
+      },
+      {
+        id: "C17",
+        name: "Cơm Gà Nướng",
+        vietnameseName: "Com Ga Nuong",
+        description: "Steam rice w/ char broiled chicken",
+        price: 11.65
+      },
+      {
+        id: "C18",
+        name: "Cơm Đu Đủ Gà Chiên Giòn",
+        vietnameseName: "Com Du Du Ga Chien Gion",
+        description: "Steam rice w/ char broiled chicken & fried chicken",
+        price: 12.65
       }
     ]
   },
   {
     id: 5,
-    name: "Beverages",
+    name: "Cơm Chiên - Fried Rice",
+    description: "Wok-tossed rice with fresh ingredients",
+    items: [
+      {
+        id: "FR39",
+        name: "Cơm Chiên Gà",
+        vietnameseName: "Com Chien Ga",
+        description: "Chicken Fried Rice",
+        price: 9.95
+      },
+      {
+        id: "FR40",
+        name: "Cơm Chiên Bò",
+        vietnameseName: "Com Chien Bo",
+        description: "Beef Fried Rice",
+        price: 9.95
+      },
+      {
+        id: "FR41",
+        name: "Cơm Chiên Tôm",
+        vietnameseName: "Com Chien Tom",
+        description: "Shrimp Fried Rice",
+        price: 9.95
+      },
+      {
+        id: "FR42",
+        name: "Cơm Chiên Đặc Biệt",
+        vietnameseName: "Com Chien Dac Biet",
+        description: "Combination Fried Rice",
+        price: 10.85,
+        featured: true,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/flm4s6v4_image.png"
+      }
+    ]
+  },
+  {
+    id: 6,
+    name: "Bò Kho - Beef Stew Soup",
+    description: "Rich, aromatic, slow-cooked Vietnamese beef stew",
+    items: [
+      {
+        id: "BK35",
+        name: "Bánh Mì Bò Kho",
+        vietnameseName: "Banh Mi Bo Kho",
+        description: "French bread w/ beef stew",
+        price: 11.65,
+        featured: true
+      },
+      {
+        id: "BK36",
+        name: "Hủ Tiếu Bò Kho",
+        vietnameseName: "Hu Tieu Bo Kho",
+        description: "Clear noodle w/ beef stew",
+        price: 13.25,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/267b74jw_image.png"
+      },
+      {
+        id: "BK37",
+        name: "Mì Bò Kho",
+        vietnameseName: "Mi Bo Kho",
+        description: "Thin egg noodle w/ beef stew",
+        price: 13.25
+      },
+      {
+        id: "BK38",
+        name: "Hủ Tiếu Mì Bò Kho",
+        vietnameseName: "Hu Tieu Mi Bo Kho",
+        description: "Clear & thin egg noodle w/ beef stew",
+        price: 13.25,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/mno488q5_image.png"
+      }
+    ]
+  },
+  {
+    id: 7,
+    name: "Mì - Hủ Tiếu",
+    description: "Thin egg noodle and clear noodle soups",
+    items: [
+      {
+        id: "M32",
+        name: "Mì Thập Cẩm",
+        vietnameseName: "Mi Thap Cam",
+        description: "Thin egg noodle soup w/ BBQ pork, shrimp, ground pork, crab meat & squid",
+        price: 13.25
+      },
+      {
+        id: "M33",
+        name: "Hủ Tiếu Thập Cẩm",
+        vietnameseName: "Hu Tieu Thap Cam",
+        description: "Clear noodle w/ BBQ pork, shrimp, ground pork, crab meat & squid",
+        price: 13.25
+      },
+      {
+        id: "M34",
+        name: "Bún Riêu",
+        vietnameseName: "Bun Rieu",
+        description: "Vermicelli noodle with minced crab meat, tofu, blood cake and tomatoes",
+        price: 13.25
+      },
+      {
+        id: "M35",
+        name: "Bún Bò Huế",
+        vietnameseName: "Bun Bo Hue",
+        description: "Spicy Beef Noodle Soup",
+        price: 13.25
+      },
+      {
+        id: "M36",
+        name: "Mì Hoành Thận",
+        vietnameseName: "Mi Hoanh Thuan",
+        description: "Wonton Egg Noodle Soup",
+        price: 13.25
+      },
+      {
+        id: "M37",
+        name: "Mì Quảng",
+        vietnameseName: "Mi Quang",
+        description: "Turmeric noodles with pork & shrimp with peanuts",
+        price: 13.25
+      }
+    ]
+  },
+  {
+    id: 8,
+    name: "Giải Khát - Beverages",
     description: "Authentic Vietnamese drinks and fresh smoothies",
     items: [
       {
-        id: "D1",
-        name: "Cà Phê Sữa Đá",
-        description: "Vietnamese Iced Coffee with Condensed Milk",
-        price: 4.75
-      },
-      {
-        id: "D2",
+        id: "GK43",
         name: "Cà Phê Đen Đá",
+        vietnameseName: "Ca Phe Den Da",
         description: "Vietnamese Iced Black Coffee",
-        price: 4.50
+        price: 4.95
       },
       {
-        id: "D3",
+        id: "GK44",
+        name: "Cà Phê Sữa Nóng",
+        vietnameseName: "Ca Phe Sua Nong",
+        description: "Hot coffee w/ condensed milk",
+        price: 4.95
+      },
+      {
+        id: "GK45",
+        name: "Cà Phê Sữa Đá",
+        vietnameseName: "Ca Phe Sua Da",
+        description: "Vietnamese Iced Coffee with Condensed Milk",
+        price: 4.95
+      },
+      {
+        id: "GK46",
+        name: "Đá Chanh",
+        vietnameseName: "Da Chanh",
+        description: "Fresh lemonade",
+        price: 2.95
+      },
+      {
+        id: "GK47",
+        name: "Soda Chanh",
+        vietnameseName: "Soda Chanh",
+        description: "Fresh lemonade w/ soda",
+        price: 3.49
+      },
+      {
+        id: "GK48",
+        name: "Sữa Đậu Nành",
+        vietnameseName: "Sua Dau Nanh",
+        description: "Soy bean milk (can)",
+        price: 1.50
+      },
+      {
+        id: "GK49",
+        name: "Nước Ngọt",
+        vietnameseName: "Nuoc Ngot",
+        description: "Soft drink (can)",
+        price: 1.50
+      },
+      {
+        id: "GK50",
         name: "Trà Đá",
-        description: "Fresh Iced Tea",
-        price: 2.50
+        vietnameseName: "Tra Da",
+        description: "Iced tea",
+        price: 1.50
       },
       {
-        id: "D4",
-        name: "Durian Smoothie",
-        description: "Fresh durian fruit smoothie",
-        price: 5.50
+        id: "GK51",
+        name: "Trà Nóng",
+        vietnameseName: "Tra Nong",
+        description: "Hot tea",
+        price: 1.50
       },
       {
-        id: "D5",
-        name: "Jackfruit Smoothie",
-        description: "Fresh jackfruit smoothie",
-        price: 5.50
+        id: "GK52",
+        name: "Trà Thái",
+        vietnameseName: "Tra Thai",
+        description: "Thai Tea",
+        price: 3.95
       },
       {
-        id: "D6",
-        name: "Soursop Smoothie",
-        description: "Fresh soursop fruit smoothie",
-        price: 5.50
+        id: "GK53",
+        name: "Coconut Juice",
+        description: "Refreshing coconut juice",
+        price: 3.95
+      },
+      {
+        id: "TM54",
+        name: "Sinh Tố Mãng Cầu",
+        vietnameseName: "Sinh To Mang Cau",
+        description: "Soursop smoothie drink",
+        price: 4.95
+      },
+      {
+        id: "TM55",
+        name: "Sinh Tố Sầu Riêng",
+        vietnameseName: "Sinh To Sau Rieng",
+        description: "Durian smoothie drink",
+        price: 4.95
+      },
+      {
+        id: "TM56",
+        name: "Sinh Tố Mít",
+        vietnameseName: "Sinh To Mit",
+        description: "Jack fruit smoothie drink",
+        price: 4.95
+      }
+    ]
+  },
+  {
+    id: 9,
+    name: "Extras",
+    description: "Additional items and customizations",
+    items: [
+      {
+        id: "E1",
+        name: "French Bread (1)",
+        price: 2.95
+      },
+      {
+        id: "E2",
+        name: "Fried Egg (1)",
+        price: 1.50
+      },
+      {
+        id: "E3",
+        name: "Noodles",
+        price: 4.00
+      },
+      {
+        id: "E4",
+        name: "Eggroll (1)",
+        price: 2.00
+      },
+      {
+        id: "E5",
+        name: "Shrimp (3)",
+        price: 4.00
+      },
+      {
+        id: "E6",
+        name: "Chicken Leg",
+        price: 5.00
+      },
+      {
+        id: "E7",
+        name: "Pork Chop",
+        price: 5.00
+      },
+      {
+        id: "E8",
+        name: "Meatballs (5)",
+        price: 5.00
+      },
+      {
+        id: "E9",
+        name: "Sub Size",
+        price: 1.00
+      },
+      {
+        id: "E10",
+        name: "Meat",
+        price: 4.00
       }
     ]
   }
@@ -226,54 +608,7 @@ export const testimonials = [
 ];
 
 export const galleryImages = [
-  {
-    id: 1,
-    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/94a0m0xc_image.png",
-    alt: "Pho Cuong Logo",
-    caption: "Authentic Vietnamese Experience"
-  },
-  {
-    id: 2,
-    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/sig2hzjt_image.png",
-    alt: "Pho Cuong Restaurant Exterior",
-    caption: "Welcome to Pho Cuong"
-  },
-  {
-    id: 3,
-    url: "https://images.unsplash.com/photo-1730900807088-8b5b4fcbd482?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxzdGVhbWluZyUyMHBobyUyMGJvd2x8ZW58MHx8fHwxNzc2MDQwNjc4fDA&ixlib=rb-4.1.0&q=85",
-    alt: "Steaming Pho Bowl",
-    caption: "Fresh & Hot Pho"
-  },
-  {
-    id: 4,
-    url: "https://customer-assets.emergentagent.com/job_c7d9d114-0b16-4b2c-99d1-8dbc87cdbe85/artifacts/neepb2qd_image.png",
-    alt: "Menu - Beef Stew & Fried Rice",
-    caption: "Signature Dishes"
-  },
-  {
-    id: 5,
-    url: "https://customer-assets.emergentagent.com/job_c7d9d114-0b16-4b2c-99d1-8dbc87cdbe85/artifacts/9r36qcrd_image.png",
-    alt: "Vietnamese Coffee & Smoothies",
-    caption: "Authentic Beverages"
-  },
-  {
-    id: 6,
-    url: "https://customer-assets.emergentagent.com/job_c7d9d114-0b16-4b2c-99d1-8dbc87cdbe85/artifacts/ukc4d5lm_image.png",
-    alt: "Specialty Fried Rice",
-    caption: "Wok-Tossed Perfection"
-  },
-  {
-    id: 7,
-    url: "https://images.unsplash.com/photo-1596663651065-2610b2bee786?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGhlcmJzfGVufDB8fHx8MTc3NjA0MDY4MXww&ixlib=rb-4.1.0&q=85",
-    alt: "Fresh Herbs",
-    caption: "Fresh Ingredients Daily"
-  },
-  {
-    id: 8,
-    url: "https://customer-assets.emergentagent.com/job_c7d9d114-0b16-4b2c-99d1-8dbc87cdbe85/artifacts/q0g98q9i_image.png",
-    alt: "Vermicelli Menu",
-    caption: "Traditional Vermicelli Bowls"
-  }
+  // Gallery will be populated later with user-provided images
 ];
 
 export const features = [
