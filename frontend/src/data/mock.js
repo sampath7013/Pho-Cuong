@@ -510,7 +510,8 @@ export const menuCategories = [
         name: "Trà Đá",
         vietnameseName: "Tra Da",
         description: "Iced tea",
-        price: 1.50
+        price: 1.50,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/2n6lqd8m_image.png"
       },
       {
         id: "GK51",
