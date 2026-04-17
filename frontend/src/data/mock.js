@@ -540,7 +540,7 @@ export const menuCategories = [
         vietnameseName: "Sinh To Mang Cau",
         description: "Soursop smoothie drink",
         price: 4.95,
-        image: "https://images.unsplash.com/photo-1758184875542-2a30993210b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHx2aWV0bmFtZXNlJTIwY29mZmVlJTIwc21vb3RoaWUlMjBmcmVzaCUyMGp1aWNlfGVufDB8fHx8MTc3NjM4OTA4OXww&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/5cb1y9zc_image.png"
       },
       {
         id: "TM55",
