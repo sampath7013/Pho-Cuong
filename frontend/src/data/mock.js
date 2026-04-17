@@ -489,7 +489,7 @@ export const menuCategories = [
         vietnameseName: "Soda Chanh",
         description: "Fresh lemonade w/ soda",
         price: 3.49,
-        image: "https://images.unsplash.com/photo-1705322149807-f5ef99a313f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHx2aWV0bmFtZXNlJTIwY29mZmVlJTIwc21vb3RoaWUlMjBmcmVzaCUyMGp1aWNlfGVufDB8fHx8MTc3NjM4OTA4OXww&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/12e6t7ct_image.png"
       },
       {
         id: "GK48",
