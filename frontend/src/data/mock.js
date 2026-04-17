@@ -688,6 +688,36 @@ export const galleryImages = [
     url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/cspluf4m_image.png",
     alt: "Vermicelli with Charbroiled Pork & Egg Roll",
     caption: "Authentic Bún Thịt Nướng - Perfectly Charbroiled"
+  },
+  {
+    id: 6,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/lkplalku_image.png",
+    alt: "Restaurant Interior with Koi Fish Art",
+    caption: "Beautiful Dining Space with Vietnamese Cultural Art"
+  },
+  {
+    id: 7,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/tjekez1s_image.png",
+    alt: "Rice Plate with Charbroiled Pork Chops",
+    caption: "Cơm Sườn Nướng - Grilled Pork Chops with Fried Egg"
+  },
+  {
+    id: 8,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/hz41shsq_image.png",
+    alt: "Bun Bo Hue Spicy Beef Noodle Soup",
+    caption: "Bún Bò Huế - Spicy & Aromatic with Fresh Herbs"
+  },
+  {
+    id: 9,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/vyuahwbw_image.png",
+    alt: "Fresh Pho Noodles Being Lifted",
+    caption: "Fresh Rice Noodles in Aromatic Broth"
+  },
+  {
+    id: 10,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/lsp3whse_image.png",
+    alt: "Mi Quang Turmeric Noodles",
+    caption: "Mì Quảng - Turmeric Noodles with Pork & Crispy Crackers"
   }
 ];
 
