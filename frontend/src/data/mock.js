@@ -60,7 +60,7 @@ export const menuCategories = [
         vietnameseName: "Banh Mi Thit Nuong",
         description: "Charbroiled pork sandwich",
         price: 3.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/267b74jw_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/r7n0zaq5_image.png"
       },
       {
         id: "A7",
