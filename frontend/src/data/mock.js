@@ -659,7 +659,36 @@ export const testimonials = [
 ];
 
 export const galleryImages = [
-  // Gallery will be populated later with user-provided images
+  {
+    id: 1,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/itl8to68_image.png",
+    alt: "Pho Cuong Restaurant Evening Exterior",
+    caption: "Welcome to Pho Cuong - Wichita's Best Vietnamese Restaurant"
+  },
+  {
+    id: 2,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/c6iztztu_image.png",
+    alt: "Restaurant Interior Dining Area",
+    caption: "Colorful Vietnamese Decor & Comfortable Seating"
+  },
+  {
+    id: 3,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/wpdagkfb_image.png",
+    alt: "Welcome Reception Area",
+    caption: "Warm Welcome with Traditional Vietnamese Decorations"
+  },
+  {
+    id: 4,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/g44319ej_image.png",
+    alt: "Dining Area Window View",
+    caption: "Bright & Clean Dining Space with Vietnamese Lanterns"
+  },
+  {
+    id: 5,
+    url: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/cspluf4m_image.png",
+    alt: "Vermicelli with Charbroiled Pork & Egg Roll",
+    caption: "Authentic Bún Thịt Nướng - Perfectly Charbroiled"
+  }
 ];
 
 export const features = [
