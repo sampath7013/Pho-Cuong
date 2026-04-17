@@ -44,7 +44,7 @@ export const menuCategories = [
         vietnameseName: "Goi Cuon",
         description: "Fresh spring rolls (2)",
         price: 5.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/823yyl6e_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/nl9l6hgi_image.png"
       },
       {
         id: "A3",
@@ -92,7 +92,7 @@ export const menuCategories = [
         vietnameseName: "Pho Tai",
         description: "Noodle soup with rare steak",
         prices: { small: 10.95, medium: 12.45, large: 13.95 },
-        image: "https://images.unsplash.com/photo-1730900979914-7e34981744b0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHx2aWV0bmFtZXNlJTIwcGhvJTIwYmVlZiUyMHJhcmUlMjBzdGVhayUyMG5vb2RsZSUyMHNvdXB8ZW58MHx8fHwxNzc2Mzg5MDg5fDA&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/u31rremz_image.png"
       },
       {
         id: "P3",
@@ -172,7 +172,7 @@ export const menuCategories = [
         vietnameseName: "Bun Thit Nuong",
         description: "Vermicelli w/ charbroiled sliced pork",
         price: 11.65,
-        image: "https://images.unsplash.com/photo-1557985776-fcacad9e6967?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHx2aWV0bmFtZXNlJTIwdmVybWljZWxsaSUyMGJ1biUyMGdyaWxsZWQlMjBwb3JrfGVufDB8fHx8MTc3NjM4OTA4OXww&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/gxlb8bzk_image.png"
       },
       {
         id: "B21",
@@ -418,7 +418,7 @@ export const menuCategories = [
         vietnameseName: "Bun Rieu",
         description: "Vermicelli noodle with minced crab meat, tofu, blood cake and tomatoes",
         price: 13.25,
-        image: "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwyfHx2aWV0bmFtZXNlJTIwcGhvJTIwYmVlZiUyMHJhcmUlMjBzdGVhayUyMG5vb2RsZSUyMHNvdXB8ZW58MHx8fHwxNzc2Mzg5MDg5fDA&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/8zvk7v35_image.png"
       },
       {
         id: "M35",
