@@ -520,7 +520,8 @@ export const menuCategories = [
         name: "Trà Nóng",
         vietnameseName: "Tra Nong",
         description: "Hot tea",
-        price: 1.50
+        price: 1.50,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/kz7sp1ai_image.png"
       },
       {
         id: "GK52",
