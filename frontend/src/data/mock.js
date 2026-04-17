@@ -556,7 +556,7 @@ export const menuCategories = [
         vietnameseName: "Sinh To Mit",
         description: "Jack fruit smoothie drink",
         price: 4.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/vsbg67o1_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/4rhv0y3u_image.png"
       }
     ]
   },
