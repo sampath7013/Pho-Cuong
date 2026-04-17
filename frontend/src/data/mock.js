@@ -532,7 +532,7 @@ export const menuCategories = [
         name: "Coconut Juice",
         description: "Refreshing coconut juice",
         price: 3.95,
-        image: "https://images.unsplash.com/photo-1699294899842-c59b12cc0249?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHx2aWV0bmFtZXNlJTIwY29mZmVlJTIwc21vb3RoaWUlMjBmcmVzaCUyMGp1aWNlfGVufDB8fHx8MTc3NjM4OTA4OXww&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/im8s6fj1_image.png"
       },
       {
         id: "TM54",
