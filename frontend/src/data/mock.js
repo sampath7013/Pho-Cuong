@@ -116,7 +116,7 @@ export const menuCategories = [
         vietnameseName: "Pho Tai Gau Gau",
         description: "Noodle soup with rare steak, well done brisket",
         prices: { small: 10.95, medium: 12.45, large: 13.95 },
-        image: "https://images.unsplash.com/photo-1697652974652-fe755a11cc93?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwzfHx2aWV0bmFtZXNlJTIwcGhvJTIwYmVlZiUyMHJhcmUlMjBzdGVhayUyMG5vb2RsZSUyMHNvdXB8ZW58MHx8fHwxNzc2Mzg5MDg5fDA&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/4d1svaba_image.png"
       },
       {
         id: "P6",
