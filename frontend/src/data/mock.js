@@ -465,7 +465,7 @@ export const menuCategories = [
         vietnameseName: "Ca Phe Sua Nong",
         description: "Hot coffee w/ condensed milk",
         price: 4.95,
-        image: "https://images.unsplash.com/photo-1623123093752-b59353db6a5e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHx2aWV0bmFtZXNlJTIwY29mZmVlJTIwc21vb3RoaWUlMjBmcmVzaCUyMGp1aWNlfGVufDB8fHx8MTc3NjM4OTA4OXww&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/67do8mwb_image.png"
       },
       {
         id: "GK45",
