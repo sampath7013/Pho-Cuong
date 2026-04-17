@@ -503,7 +503,8 @@ export const menuCategories = [
         name: "Nước Ngọt",
         vietnameseName: "Nuoc Ngot",
         description: "Soft drink (can)",
-        price: 1.50
+        price: 1.50,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/f3z19gwb_image.png"
       },
       {
         id: "GK50",
