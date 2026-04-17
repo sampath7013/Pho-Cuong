@@ -741,3 +741,61 @@ export const features = [
     icon: "star"
   }
 ];
+
+export const amenitiesAndServices = {
+  accessibility: [
+    { name: "Wheelchair accessible entrance", icon: "accessibility" },
+    { name: "Wheelchair accessible parking lot", icon: "parking-square" },
+    { name: "Wheelchair accessible restroom", icon: "accessibility" },
+    { name: "Wheelchair accessible seating", icon: "armchair" }
+  ],
+  serviceOptions: [
+    { name: "Dine-in", icon: "utensils" },
+    { name: "Takeout", icon: "shopping-bag" },
+    { name: "Delivery", icon: "truck" }
+  ],
+  highlights: [
+    { name: "Great tea selection", icon: "coffee" },
+    { name: "Serves local specialty", icon: "award" }
+  ],
+  popularFor: [
+    { name: "Lunch", icon: "sun" },
+    { name: "Dinner", icon: "moon" },
+    { name: "Solo dining", icon: "user" }
+  ],
+  offerings: [
+    { name: "Coffee", icon: "coffee" },
+    { name: "Comfort food", icon: "heart" },
+    { name: "Healthy options", icon: "leaf" },
+    { name: "Quick bite", icon: "zap" },
+    { name: "Small plates", icon: "utensils" },
+    { name: "Vegetarian options", icon: "leaf" }
+  ],
+  diningOptions: [
+    { name: "Lunch", icon: "sun" },
+    { name: "Dinner", icon: "moon" },
+    { name: "Dessert", icon: "ice-cream" },
+    { name: "Table service", icon: "concierge" }
+  ],
+  atmosphere: [
+    { name: "Casual", icon: "smile" },
+    { name: "Quiet", icon: "volume-x" }
+  ],
+  planning: [
+    { name: "Accepts reservations", icon: "calendar-check" }
+  ],
+  payments: [
+    { name: "Credit cards", icon: "credit-card" },
+    { name: "Debit cards", icon: "credit-card" },
+    { name: "NFC mobile payments", icon: "smartphone" }
+  ],
+  children: [
+    { name: "Good for kids", icon: "baby" },
+    { name: "High chairs available", icon: "armchair" }
+  ],
+  parking: [
+    { name: "Free parking lot", icon: "parking-circle" },
+    { name: "Free street parking", icon: "map-pin" },
+    { name: "Usually plenty of parking", icon: "check-circle" }
+  ]
+};
