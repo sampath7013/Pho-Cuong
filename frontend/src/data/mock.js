@@ -157,7 +157,7 @@ export const menuCategories = [
         description: "Chicken noodle soup served with fresh bean sprout, basil, lime, cilantro, red onion, green onion and jalapeño",
         prices: { medium: 12.85, large: 13.85 },
         featured: true,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/crg6bscm_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/y8lubmor_image.png"
       }
     ]
   },
