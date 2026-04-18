@@ -428,7 +428,8 @@ export const menuCategories = [
         vietnameseName: "Bun Bo Hue",
         description: "Spicy Beef Noodle Soup",
         price: 13.25,
-        image: "https://images.unsplash.com/photo-1697652974652-fe755a11cc93?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwzfHx2aWV0bmFtZXNlJTIwcGhvJTIwYmVlZiUyMHJhcmUlMjBzdGVhayUyMG5vb2RsZSUyMHNvdXB8ZW58MHx8fHwxNzc2Mzg5MDg5fDA&ixlib=rb-4.1.0&q=85"
+        featured: true,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/y4ybvsc8_image.png"
       },
       {
         id: "M36",
