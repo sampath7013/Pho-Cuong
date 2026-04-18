@@ -27,7 +27,7 @@ export const restaurantInfo = {
 export const menuCategories = [
   {
     id: 1,
-    name: "Khai Vị - Appetizers",
+    name: "Appetizers",
     description: "Perfect starters to begin your Vietnamese culinary journey",
     items: [
       {
@@ -74,7 +74,7 @@ export const menuCategories = [
   },
   {
     id: 2,
-    name: "Phở Bò - Beef Noodle Soup",
+    name: "Beef Noodle Soup",
     description: "Traditional Vietnamese soup with rice noodles, aromatic beef broth, and fresh herbs",
     items: [
       {
@@ -163,7 +163,7 @@ export const menuCategories = [
   },
   {
     id: 3,
-    name: "Bún - Vermicelli",
+    name: "Vermicelli",
     description: "Rice vermicelli noodles with fresh vegetables and herbs",
     items: [
       {
@@ -243,7 +243,7 @@ export const menuCategories = [
   },
   {
     id: 4,
-    name: "Cơm Đĩa - Steam Rice Plate",
+    name: "Steam Rice Plate",
     description: "Steamed rice served with grilled meats and vegetables",
     items: [
       {
@@ -314,7 +314,7 @@ export const menuCategories = [
   },
   {
     id: 5,
-    name: "Cơm Chiên - Fried Rice",
+    name: "Fried Rice",
     description: "Wok-tossed rice with fresh ingredients",
     items: [
       {
@@ -354,7 +354,7 @@ export const menuCategories = [
   },
   {
     id: 6,
-    name: "Bò Kho - Beef Stew Soup",
+    name: "Beef Stew Soup",
     description: "Rich, aromatic, slow-cooked Vietnamese beef stew",
     items: [
       {
@@ -395,7 +395,7 @@ export const menuCategories = [
   },
   {
     id: 7,
-    name: "Mì - Hủ Tiếu",
+    name: "Egg Noodle & Rice Noodle",
     description: "Thin egg noodle and clear noodle soups",
     items: [
       {
@@ -451,7 +451,7 @@ export const menuCategories = [
   },
   {
     id: 8,
-    name: "Giải Khát - Beverages",
+    name: "Beverages",
     description: "Authentic Vietnamese drinks and fresh smoothies",
     items: [
       {
