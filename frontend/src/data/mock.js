@@ -389,7 +389,7 @@ export const menuCategories = [
         vietnameseName: "Hu Tieu Mi Bo Kho",
         description: "Clear & thin egg noodle w/ beef stew",
         price: 13.25,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/5r9xl4f4_image.png"
       }
     ]
   },
