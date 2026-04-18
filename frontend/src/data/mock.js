@@ -236,7 +236,8 @@ export const menuCategories = [
         vietnameseName: "Bun Bo Tai (Da Nang Style)",
         description: "Vermicelli noodle soup w/ well done brisket, eye round steak, pork leg and pork cake blood",
         price: 13.25,
-        image: "https://images.unsplash.com/photo-1766050587783-1c90751275dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHx2aWV0bmFtZXNlJTIwdmVybWljZWxsaSUyMGJ1biUyMGdyaWxsZWQlMjBwb3JrfGVufDB8fHx8MTc3NjM4OTA4OXww&ixlib=rb-4.1.0&q=85"
+        featured: true,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/2mdwirjv_image.png"
       }
     ]
   },
