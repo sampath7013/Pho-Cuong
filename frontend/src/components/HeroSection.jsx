@@ -37,7 +37,7 @@ const HeroSection = () => {
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
             Wichita's Definitive
-            <span className="block text-red-500 mt-2">Pho Experience</span>
+            <span className="block text-red-500 mt-2">Soup Experience</span>
           </h1>
 
           {/* Sub-headline */}

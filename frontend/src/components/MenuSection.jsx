@@ -36,7 +36,7 @@ const MenuSection = () => {
                   : 'bg-slate-800 text-cream hover:bg-slate-700 hover:text-white'
               }`}
             >
-              {category.name.split(' - ')[0]}
+              {category.name}
             </button>
           ))}
         </div>
@@ -47,6 +47,7 @@ const MenuSection = () => {
             <h3 className="text-3xl font-bold text-white mb-3" style={{ fontFamily: "'Playfair Display', serif" }}>
               {activeData.name}
             </h3>
+            <p className="text-sm text-cream/60 italic mb-2">{activeData.vietnameseName}</p>
             <p className="text-cream/80 text-lg">{activeData.description}</p>
           </div>
 
