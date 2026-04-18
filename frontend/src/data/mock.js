@@ -323,7 +323,7 @@ export const menuCategories = [
         vietnameseName: "Com Chien Ga",
         description: "Chicken Fried Rice",
         price: 9.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/flm4s6v4_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/u1fn48gf_image.png"
       },
       {
         id: "FR40",
