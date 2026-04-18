@@ -372,7 +372,7 @@ export const menuCategories = [
         vietnameseName: "Hu Tieu Bo Kho",
         description: "Clear noodle w/ beef stew",
         price: 13.25,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/t3mf9rsr_image.png"
       },
       {
         id: "BK37",
