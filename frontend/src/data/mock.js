@@ -284,7 +284,7 @@ export const menuCategories = [
         vietnameseName: "Com Bi Thit Nuong",
         description: "Steam rice w/ char broiled sliced pork & shredded pork",
         price: 11.65,
-        image: "https://images.unsplash.com/photo-1766050587783-1c90751275dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHx2aWV0bmFtZXNlJTIwcmljZSUyMHBsYXRlJTIwY29tJTIwZGlhJTIwcG9yayUyMGNob3B8ZW58MHx8fHwxNzc2Mzg5MDg5fDA&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/abpymjxw_image.png"
       },
       {
         id: "C16",
