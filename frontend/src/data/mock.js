@@ -364,7 +364,7 @@ export const menuCategories = [
         description: "French bread w/ beef stew",
         price: 11.65,
         featured: true,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/wbmsfszm_image.png"
       },
       {
         id: "BK36",
