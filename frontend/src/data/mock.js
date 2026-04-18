@@ -339,7 +339,7 @@ export const menuCategories = [
         vietnameseName: "Com Chien Tom",
         description: "Shrimp Fried Rice",
         price: 9.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/flm4s6v4_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/jr689zg0_image.png"
       },
       {
         id: "FR42",
