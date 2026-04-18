@@ -331,7 +331,7 @@ export const menuCategories = [
         vietnameseName: "Com Chien Bo",
         description: "Beef Fried Rice",
         price: 9.95,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/flm4s6v4_image.png"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/nju0utge_image.png"
       },
       {
         id: "FR41",
