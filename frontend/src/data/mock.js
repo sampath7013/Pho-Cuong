@@ -204,7 +204,7 @@ export const menuCategories = [
         vietnameseName: "Bun Ga Nuong Cha Gio",
         description: "Vermicelli w/ charbroiled chicken & egg roll",
         price: 11.65,
-        image: "https://images.unsplash.com/photo-1766050587783-1c90751275dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHx2aWV0bmFtZXNlJTIwdmVybWljZWxsaSUyMGJ1biUyMGdyaWxsZWQlMjBwb3JrfGVufDB8fHx8MTc3NjM4OTA4OXww&ixlib=rb-4.1.0&q=85"
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/i884hsa6_image.png"
       },
       {
         id: "B27",
