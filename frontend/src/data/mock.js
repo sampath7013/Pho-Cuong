@@ -380,7 +380,8 @@ export const menuCategories = [
         vietnameseName: "Mi Bo Kho",
         description: "Thin egg noodle w/ beef stew",
         price: 13.25,
-        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/ykomvu8u_image.png"
+        featured: true,
+        image: "https://customer-assets.emergentagent.com/job_pho-cuong-wichita/artifacts/yogvc9at_image.png"
       },
       {
         id: "BK38",
